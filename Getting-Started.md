@@ -1,5 +1,3 @@
-# Getting started
-
 In this tutorial we'll demonstrate how JSONForms can be integrated into an existing AngularJS application and how it eases the development process of web forms. We’ll create a simple form for a user based on a JSON schema and a custom UI schema. The rendered result will be bound to the underlying model by making use of Angular’s two-way-databinding. At the end we’ll change the UI schema to demonstrate the benefits of the declarative approach.
 
 So, let’s get started. First of all, please clone this github repository:
