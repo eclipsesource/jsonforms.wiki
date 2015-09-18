@@ -12,8 +12,8 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 
 > Help > Install New Software
 
-Add this Update Site URL TODOTODO and make sure to select 'Group items by category'. You should see the EMF2Web category. 
-Activate the checkbox and press _Next_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
+Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
+Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
 
 Now we'll need a EMF Forms View Model which can be exported. We'll use the EMFForms Make it happen example model here. To create the example project, go to
 
@@ -30,3 +30,5 @@ The JSON Schema Generator traverses all EStructuralFeatures of the corresponding
 The JSONForms UI Schema Generator traverses all elements of the given view generating each control with a reference to the corresponding datatype in the JSON Schema.
 
 But enough of the theory, let’s continue the example. After you selected the Export to JSONForms action from above, an exporter wizard shows up.
+
+![EMFForms to JSONForms Wizard](https://drive.google.com/open?id=0B0on8LO2mrLDb3F1TUpUU25YemM)
