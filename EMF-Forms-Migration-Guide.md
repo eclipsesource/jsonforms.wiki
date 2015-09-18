@@ -8,7 +8,7 @@ In this tutorial we will create a bridge from EMF Forms to JSONForms. This enabl
 * use EMF Forms as a View-Model editor for JSONForms
 * convert existing Ecore and EMF Forms view models to the web
 
-But, first, we'll need to take care setting up the development environment.
+But, first, we'll need to take care of setting up the development environment.
 
 ## Preparations
 
@@ -25,7 +25,11 @@ Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If pr
 
 ### Cloning the JSONForms seed project
 
-TODO
+The [JSONForms seed project](https://github.com/eclipsesource/jsonforms-seed) serves as a starting point for a JSONForms-based project. It includes everything you need to get started. In order to do so, first clone the project:
+
+`git clone https://github.com/eclipsesource/jsonforms-seed.git`
+
+When finished, switch to the directory and execute `bower install` (if you don't have bower installed, please [see here](http://bower.io/#install-bower) for detailed instructions how to do s0) and your are done. You can open the `index.html` to see a very basic rendered form in action. The schema and UI schema which this template is based on, can be found in the `js/` sub directoy of the project (`schema.js` and `ui-schema.js` files respectively).
 
 ## How-to
 
@@ -51,7 +55,7 @@ But enough of the theory, let’s continue the example. After you selected the E
 
 1. The type of the generated model. The type is of the form EClass.name + Model/View
 
-2. The location where this generated schema will be saved to. By selecting Browse you can choose a workspace or filesystem location
+2. The location where this generated schema will be saved to. By selecting _Browse_ you can choose a workspace or filesystem location. Please overwrite the `schema.js` and the `ui-schema.js` in the `js` subdirectory of the seed project respectively when prompted for a location where to put the schema/UI schema.
 
 3. By checking this option, the generated JSON data will be wrapped in JavaScript files according to the JSONForms seed project
 
