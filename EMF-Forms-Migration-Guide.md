@@ -29,7 +29,7 @@ The [JSONForms seed project](https://github.com/eclipsesource/jsonforms-seed) se
 
 `git clone https://github.com/eclipsesource/jsonforms-seed.git`
 
-When finished, switch to the directory and execute `bower install` (if you don't have bower installed, please [see here](http://bower.io/#install-bower) for detailed instructions how to do s0) and your are done. You can open the `index.html` to see a very basic rendered form in action. The schema and UI schema which this template is based on, can be found in the `js/` sub directoy of the project (`schema.js` and `ui-schema.js` files respectively).
+When finished, switch to the directory and execute `bower install` (if you don't have bower installed, please [see here](http://bower.io/#install-bower) for detailed instructions how to do so) and your are done. You can open the `index.html` to see a very basic rendered form in action. The schema and UI schema which this template is based on, can be found in the `js/` sub directoy of the project (`schema.js` and `ui-schema.js` files respectively).
 
 ## How-to
 
