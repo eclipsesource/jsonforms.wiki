@@ -15,9 +15,9 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 ![Menu for installing new software](images/install-new-software.png)
 
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
-Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
+Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
 
-Now we'll need a EMF Forms View Model which can be exported. We'll use the EMF Forms Make it happen example model here. To create the example project, go to
+Now we'll need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
 
 > New > Examples > EMF Forms > Make it happen: view model
 
