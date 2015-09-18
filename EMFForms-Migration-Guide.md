@@ -12,7 +12,7 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 
 > Help > Install New Software
 
-![Menu for installing new software](images/install-new-software)
+![Menu for installing new software](images/install-new-software.png)
 
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
 Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
@@ -49,6 +49,6 @@ For this example please check the optional “Wrap in JavaScript example” to w
 
 Now let’s startup the JSONForms application and let’s look at the result.
 
-TODO
+![Rendered form](images/emf2web-rendered-form.png)
 
-You are encouraged to play around with the View model and re-export it as often as you want. If you have any questions, issues or problems you can either open a issue or drop us a mail.
+You are encouraged to play around with the View model and re-export it as often as you want. If you have any questions or problems you can either [open an issue](https://github.com/eclipsesource/jsonforms/issues/new) or drop us a mail at `info@jsonforms.org`.
