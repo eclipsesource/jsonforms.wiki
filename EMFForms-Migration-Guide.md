@@ -12,6 +12,8 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 
 > Help > Install New Software
 
+![Menu for installing new software](images/install-new-software)
+
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
 Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
 
@@ -23,6 +25,8 @@ and follow the wizard. When finished, you'll have three additional projects in y
 
 > EMF Forms > Export to JSONForms.
 
+![JSONForms export entry](images/emf2web-context-menu.png)
+
 To understand what happens behind the scenes remember that each view has a “Root EClass”. The exporter generates a JSON Schema for that EClass as well as  a JSONForms UI Schema for the selected view.
 
 The JSON Schema Generator traverses all EStructuralFeatures of the corresponding EClass and generates a property for each one of them. Since JSONSchema uses a simpler set of attributes (number, integer, string and boolean) the Ecore datatypes are mapped to these types. Other referenced EClasses are embedded into the JSON Schema directly. Since this leads to a problem with circular references, all references which are pointing back to the original EClass are removed. 
@@ -31,4 +35,20 @@ The JSONForms UI Schema Generator traverses all elements of the given view gener
 
 But enough of the theory, let’s continue the example. After you selected the Export to JSONForms action from above, an exporter wizard shows up.
 
-![EMFForms to JSONForms Wizard](https://drive.google.com/open?id=0B0on8LO2mrLDb3F1TUpUU25YemM)
+![EMFForms to JSONForms Wizard](images/emf2web-wizard.png)
+
+1. The type of the generated model. The type is of the form EClass.name + Model/View
+
+2. The location where this generated schema will be saved to. By selecting Browse you can choose a workspace or filesystem location
+
+3. By checking this option, the generated JSON data will be wrapped in JavaScript files according to the JSONForms seed project
+
+4. The generated JSON Schema. If you want to change or edit the generated file just edit the conent of this textbox.
+
+For this example please check the optional “Wrap in JavaScript example” to wrap the generated schemas for the JSONForms seed project. For “UserModel” select the location of the “schema.js” file and for “UserView” select the location of the “ui-schema.js” of the JSONForms seed project.
+
+Now let’s startup the JSONForms application and let’s look at the result.
+
+TODO
+
+You are encouraged to play around with the View model and re-export it as often as you want. If you have any questions, issues or problems you can either open a issue or drop us a mail.
