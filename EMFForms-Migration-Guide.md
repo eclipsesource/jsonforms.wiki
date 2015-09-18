@@ -1,0 +1,32 @@
+#EMFForms Migration Guide
+
+Make sure to read both [EMFForms](http://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/) and [JSONForms](https://github.com/eclipsesource/jsonforms/wiki/Getting-Started) “Getting started” tutorials to understand the following topic and setup for both frameworks.
+
+Both frameworks are mighty constructs which fulfill the same need in two different worlds: Generating an User Interface based on a UI Schema and Data Schema
+
+In this tutorial we will create a bridge from EMFForms to JSONForms. This enables us to:
+* use EMFForms as a View-Model editor for JSONForms
+* convert existing Ecore and EMFForms models to the web
+
+First, we'll need to download Eclipse and install the Bridge Tooling. For this purpose we'll use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
+
+> Help > Install New Software
+
+Add this Update Site URL TODOTODO and make sure to select 'Group items by category'. You should see the EMF2Web category. 
+Activate the checkbox and press _Next_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
+
+Now we'll need a EMF Forms View Model which can be exported. We'll use the EMFForms Make it happen example model here. To create the example project, go to
+
+> New > Examples > EMF Forms > Make it happen: view model
+
+and follow the wizard. When finished, you'll have three additional projects in your workspace. In the `org.eclipse.emf.ecp.makeithappen.viewmodel` project, open the context menu of your `viewmodels/User.view` model (right-click) and select 
+
+> EMF Forms > Export to JSONForms.
+
+To understand what happens behind the scenes remember that each view has a “Root EClass”. The exporter generates a JSON Schema for that EClass as well as  a JSONForms UI Schema for the selected view.
+
+The JSON Schema Generator traverses all EStructuralFeatures of the corresponding EClass and generates a property for each one of them. Since JSONSchema uses a simpler set of attributes (number, integer, string and boolean) the Ecore datatypes are mapped to these types. Other referenced EClasses are embedded into the JSON Schema directly. Since this leads to a problem with circular references, all references which are pointing back to the original EClass are removed. 
+
+The JSONForms UI Schema Generator traverses all elements of the given view generating each control with a reference to the corresponding datatype in the JSON Schema.
+
+But enough of the theory, let’s continue the example. After you selected the Export to JSONForms action from above, an exporter wizard shows up.
