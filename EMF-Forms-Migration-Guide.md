@@ -1,12 +1,12 @@
-#EMFForms Migration Guide
+#EMF Forms Migration Guide
 
-Make sure to read both [EMFForms](http://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/) and [JSONForms](https://github.com/eclipsesource/jsonforms/wiki/Getting-Started) “Getting started” tutorials to understand the following topic and setup for both frameworks.
+Make sure to read both [EMF Forms](http://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/) and [JSONForms](https://github.com/eclipsesource/jsonforms/wiki/Getting-Started) “Getting started” tutorials to understand the following topic and setup for both frameworks.
 
 Both frameworks are mighty constructs which fulfill the same need in two different worlds: Generating an User Interface based on a UI Schema and Data Schema
 
-In this tutorial we will create a bridge from EMFForms to JSONForms. This enables us to:
-* use EMFForms as a View-Model editor for JSONForms
-* convert existing Ecore and EMFForms models to the web
+In this tutorial we will create a bridge from EMF Forms to JSONForms. This enables us to:
+* use EMF Forms as a View-Model editor for JSONForms
+* convert existing Ecore and EMF Forms view models to the web
 
 First, we'll need to download Eclipse and install the Bridge Tooling. For this purpose we'll use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
 
@@ -17,7 +17,7 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
 Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart.
 
-Now we'll need a EMF Forms View Model which can be exported. We'll use the EMFForms Make it happen example model here. To create the example project, go to
+Now we'll need a EMF Forms View Model which can be exported. We'll use the EMF Forms Make it happen example model here. To create the example project, go to
 
 > New > Examples > EMF Forms > Make it happen: view model
 
@@ -35,7 +35,7 @@ The JSONForms UI Schema Generator traverses all elements of the given view gener
 
 But enough of the theory, let’s continue the example. After you selected the Export to JSONForms action from above, an exporter wizard shows up.
 
-![EMFForms to JSONForms Wizard](images/emf2web-wizard.png)
+![EMF Forms to JSONForms Wizard](images/emf2web-wizard.png)
 
 1. The type of the generated model. The type is of the form EClass.name + Model/View
 
