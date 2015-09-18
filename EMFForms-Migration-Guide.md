@@ -31,4 +31,16 @@ The JSONForms UI Schema Generator traverses all elements of the given view gener
 
 But enough of the theory, let’s continue the example. After you selected the Export to JSONForms action from above, an exporter wizard shows up.
 
-![EMFForms to JSONForms Wizard](https://drive.google.com/open?id=0B0on8LO2mrLDb3F1TUpUU25YemM)
+![EMFForms to JSONForms Wizard](images/emf2web-wizard.png)
+1. The type of the generated model. The type is of the form EClass.name + Model/View.
+2. The location where this generated schema will be saved to. By selecting Browse you can choose a workspace or filesystem location.
+3. By checking this option, the generated JSON data will be wrapped in JavaScript files according to the JSONForms seed project.
+4. The generated JSON Schema. If you want to change or edit the generated file just edit the conent of this textbox.
+
+For this example please check the optional “Wrap in JavaScript example” to wrap the generated schemas for the JSONForms seed project. For “UserModel” select the location of the “schema.js” file and for “UserView” select the location of the “ui-schema.js” of the JSONForms seed project.
+
+Now let’s startup the JSONForms application and let’s look at the result.
+
+TODO
+
+You are encouraged to play around with the View model and re-export it as often as you want. If you have any questions, issues or problems you can either open a issue or drop us a mail.
