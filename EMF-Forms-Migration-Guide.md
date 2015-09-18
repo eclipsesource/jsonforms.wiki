@@ -8,6 +8,12 @@ In this tutorial we will create a bridge from EMF Forms to JSONForms. This enabl
 * use EMF Forms as a View-Model editor for JSONForms
 * convert existing Ecore and EMF Forms view models to the web
 
+But, first, we'll need to take care setting up the development environment.
+
+## Preparations
+
+### Installing Eclipse
+
 First, we'll need to download Eclipse and install the Bridge Tooling. For this purpose we'll use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
 
 > Help > Install New Software
@@ -17,7 +23,13 @@ First, we'll need to download Eclipse and install the Bridge Tooling. For this p
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
 Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If prompted with a Security Warning, press _OK_. When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
 
-Now we'll need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
+### Cloning the JSONForms seed project
+
+TODO
+
+### 
+
+We're set. We'll now need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
 
 > New > Examples > EMF Forms > Make it happen: view model
 
