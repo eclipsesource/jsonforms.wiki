@@ -27,7 +27,7 @@ Activate the checkbox and press _Next_. Accept the EPL and click _Finish_. If pr
 
 TODO
 
-### 
+## How-to
 
 We're set. We'll now need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
 
