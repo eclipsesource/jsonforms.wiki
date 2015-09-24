@@ -2,19 +2,15 @@
 
 Make sure to read both [EMF Forms](http://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/) and [JSONForms](https://github.com/eclipsesource/jsonforms/wiki/Getting-Started) “Getting started” tutorials to understand the following topic and setup for both frameworks.
 
-Both frameworks are mighty constructs which fulfill the same need in two different worlds: Generating an User Interface based on a UI Schema and Data Schema
+Both frameworks fulfill the same requirement based on two different technology stacks: Efficiently creating an User Interface based on a given Data Schema. In both frameworks, instead of manually coding the UI, it is described by an UI Schema. The name for this artefact is "UI Schema" in JSON Forms and "View Model" in EMF Forms. Both formats are compatible to each other, so it is possible to reuse it. Currently we offer an automatic transformation from a EMF Forms View Model to a JSON Forms UI Schema. Also we provide a transformation from an Ecore data model definition (used by EMF Forms) to a JSON Schema (used by JSON Forms). This allows to use the powerful Eclipse-based tooling for EMF Forms and EMF to create UI Schemas and JSON Schemas for JSON Forms.
 
-In this tutorial we will create a bridge from EMF Forms to JSONForms. This enables us to:
-* use EMF Forms as a View-Model editor for JSONForms
-* convert existing Ecore and EMF Forms view models to the web
-
-But, first, we'll need to take care of setting up the development environment.
+To use the integration, you need set up the Eclipse development environment, first.
 
 ## Preparations
 
 ### Installing Eclipse
 
-First, we'll need to download Eclipse and install the Bridge Tooling. For this purpose we'll use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
+First, you need to download Eclipse and install the Integration Tooling. For this purpose, use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
 
 > Help > Install New Software
 
