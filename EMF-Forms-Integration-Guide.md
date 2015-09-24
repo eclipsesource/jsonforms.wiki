@@ -17,15 +17,16 @@ First, you need to download Eclipse and install the Integration Tooling. For thi
 ![Menu for installing new software](images/install-new-software.png)
 
 Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
-Activate the checkbox (this installs all 4 items in the category) and press _Next_. Accept the EPL and click _Finish_. If prompted with a warning, that unsigned content is installed, press _OK_ (Milestone builds are not signed). When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
+Activate the checkbox (this installs all 4 items in the category). If you do not have EMF Forms and EMF Client Platform in version 1.8.x installed, also select the feature "ECP SDK 3.x" in the category "All SDKs (install one of these). Press _Next_. Accept the EPL and click _Finish_. If prompted with a warning, that unsigned content is installed, press _OK_ (Milestone builds are not signed). When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
 
 ### Cloning the JSONForms seed project
 
-The [JSONForms seed project](https://github.com/eclipsesource/jsonforms-seed) serves as a starting point for a JSONForms-based project. It includes everything you need to get started. In order to do so, first clone the project:
+The [JSONForms seed project](https://github.com/eclipsesource/jsonforms-seed) serves as a starting point for a JSONForms-based project. It includes everything you need to get started. Of course, you can also use your own JSON application.
+In order to do so, first clone the project:
 
 `git clone https://github.com/eclipsesource/jsonforms-seed.git`
 
-When finished, switch to the directory and execute `bower install` (if you don't have bower installed, please [see here](http://bower.io/#install-bower) for detailed instructions how to do so) and your are done. You can open the `index.html` to see a very basic rendered form in action. The schema and UI schema which this template is based on, can be found in the `js/` sub directoy of the project (`schema.js` and `ui-schema.js` files respectively).
+When finished, switch to the directory and execute `bower install` (if you don't have bower installed, please [see here](http://bower.io/#install-bower) for detailed instructions how to do so) and your are done. You can open the `index.html` to see a very basic rendered form in action. The schema and UI schema which this template is based on, can be found in the `js/` sub directoy of the project (`schema.js` and `ui-schema.js` files respectively). Please see the [JSON Forms Getting Started](https://github.com/eclipsesource/jsonforms/wiki/Getting%20Started) for more information about the JSON Forms seed project.
 
 ## How-to
 
