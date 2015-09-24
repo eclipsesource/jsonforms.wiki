@@ -10,7 +10,7 @@ To use the integration, you need set up the Eclipse development environment, fir
 
 ### Installing Eclipse
 
-First, you need to download Eclipse and install the Integration Tooling. For this purpose, use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/SR1-RC2/eclipse-modeling-mars-1-RC2-win32.zip). Extract the archive and start Eclipse. When started, go to
+First, you need to download Eclipse and install the Integration Tooling. For this purpose, use the latest [Eclipse Mars Modeling Edition](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/marsr). Extract the archive and start Eclipse. When started, go to
 
 > Help > Install New Software
 
