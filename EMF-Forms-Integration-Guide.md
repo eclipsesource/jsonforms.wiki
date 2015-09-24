@@ -68,3 +68,8 @@ Now let’s startup the JSONForms application and let’s look at the result.
 ![Rendered form](images/emf2web-rendered-form.png)
 
 You are encouraged to play around with the View model and re-export it as often as you want. If you have any questions or problems you can either [open an issue](https://github.com/eclipsesource/jsonforms/issues/new) or drop us a mail at `info@jsonforms.org`.
+
+## Current limitations
+The current implementation of the JSONForms has some limitations which will be fixed soon. Currently these limitations are:
+* all controls have to point to a feature of the Root EClass
+* per type only a single reference is considered during the export, i.e. when there are multiple references with the same type only one will be considered during the export
