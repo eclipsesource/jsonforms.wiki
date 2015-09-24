@@ -22,7 +22,8 @@ Activate the checkbox (this installs all 4 items in the category). If you do not
 ### Cloning the JSONForms seed project
 
 The [JSONForms seed project](https://github.com/eclipsesource/jsonforms-seed) serves as a starting point for a JSONForms-based project. It includes everything you need to get started. Of course, you can also use your own JSON application.
-In order to do so, first clone the project:
+
+In order to use the JSON Forms seed project, first clone the project:
 
 `git clone https://github.com/eclipsesource/jsonforms-seed.git`
 
@@ -30,7 +31,7 @@ When finished, switch to the directory and execute `bower install` (if you don't
 
 ## How-to
 
-We're set. We'll now need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
+You'll now need a EMF Forms View Model which can be exported. We'll use the EMF Forms 'Make it happen' example model here. To create the example project, go to
 
 > New > Examples > EMF Forms > Make it happen: view model
 
