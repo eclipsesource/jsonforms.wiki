@@ -1,4 +1,4 @@
-#EMF Forms Migration Guide
+#EMF Forms Integration Guide
 
 Make sure to read both [EMF Forms](http://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/) and [JSONForms](https://github.com/eclipsesource/jsonforms/wiki/Getting-Started) “Getting started” tutorials to understand the following topic and setup for both frameworks.
 
