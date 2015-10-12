@@ -74,4 +74,4 @@ The current implementation of the JSONForms has some limitations which will be f
 * certain layouts and widgets like Categorizations or custom controls are not yet supported
 * No support for rules yet
 
-If you find anything that is missing or broken please do not hesistate to [open an issue](https://github.com/eclipsesource/jsonforms/issues/new).
+If you find anything that is missing or broken please do not hesitate to [open an issue](https://github.com/eclipsesource/jsonforms/issues/new).
