@@ -43,7 +43,7 @@ and follow the wizard. When finished, you'll have three additional projects in y
 
 To understand what happens behind the scenes remember that each view has a “Root EClass”. The exporter generates a JSON Schema for that EClass as well as  a JSONForms UI Schema for the selected view.
 
-The JSON Schema Generator traverses all EStructuralFeatures of the corresponding EClass and generates a property for each one of them. Since JSONSchema uses a simpler set of attributes (number, integer, string and boolean) the Ecore datatypes are mapped to these types. Other referenced EClasses are embedded into the JSON Schema directly. Since this leads to a problem with circular references, all references which are pointing back to the original EClass are removed. 
+The JSON Schema Generator traverses all EStructuralFeatures of the corresponding EClass and generates a property for each one of them. Since JSONSchema uses a simpler set of attributes (number, integer, string and boolean) the Ecore datatypes are mapped to these types. To simplify the generated schemas we chose to embed referenced EClasses into the JSON Schema directly. Since this leads to a problem with circular references, all references which are pointing back to the original EClass are removed. 
 
 The JSONForms UI Schema Generator traverses all elements of the given view generating each control with a reference to the corresponding datatype in the JSON Schema.
 
