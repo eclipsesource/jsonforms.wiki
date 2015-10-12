@@ -71,3 +71,7 @@ You are encouraged to play around with the View model and re-export it as often 
 The current implementation of the JSONForms has some limitations which will be fixed soon. Currently these limitations are:
 * all controls have to point to a feature of the Root EClass
 * per type only a single reference is considered during the export, i.e. when there are multiple references with the same type only one will be considered during the export
+* certain layouts and widgets like Categorizations or custom controls are not yet supported
+* No support for rules yet
+
+If you find anything that is missing or broken please do not hesistate to [open an issue](https://github.com/eclipsesource/jsonforms/issues/new).
