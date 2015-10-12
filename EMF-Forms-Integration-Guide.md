@@ -61,7 +61,7 @@ But enough of the theory, let’s continue the example. After you selected the E
 
 For this example please check the optional “Wrap in JavaScript example” to wrap the generated schemas for the JSONForms seed project. For “UserModel” select the location of the “schema.js” file and for “UserView” select the location of the “ui-schema.js” of the JSONForms seed project.
 
-Now let’s startup the JSONForms application and let’s look at the result.
+Now let’s startup the JSONForms application and let’s look at the result. You can do so by navigating to the jsonforms-seed folder and open the `index.html` file.
 
 ![Rendered form](images/emf2web-rendered-form.png)
 
