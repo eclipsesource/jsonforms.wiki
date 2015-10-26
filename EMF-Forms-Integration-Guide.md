@@ -16,7 +16,7 @@ First, you need to download Eclipse and install the Integration Tooling. For thi
 
 ![Menu for installing new software](images/install-new-software.png)
 
-Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18/180_M1) and make sure to select 'Group items by category'. You should see the EMF2Web category. 
+Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18) and make sure to select 'Group items by category'. You should see the EMFForms2JSONForms category. 
 Activate the checkbox (this installs all 4 items in the category). If you do not have EMF Forms and EMF Client Platform in version 1.8.x installed, also select the feature "ECP SDK 3.x" in the category "All SDKs (install one of these). Press _Next_. Accept the EPL and click _Finish_. If prompted with a warning, that unsigned content is installed, press _OK_ (Milestone builds are not signed). When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
 
 ### Cloning the JSONForms seed project
