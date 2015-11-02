@@ -4,7 +4,7 @@ So, let’s get started. First of all, please clone this github repository:
 
 [https://github.com/eclipsesource/jsonforms-seed.git](https://github.com/eclipsesource/jsonforms-seed.git)
 
-This repository contains a basic JSONForms project template to get you started. It contains an index.html as well as an app.js file containing the application logic. The index.html specifies all relevant dependencies as well as some boilerplate HTML. To retrieve all dependencies we’ll use Bower. If you don’t have Bower yet installed (or never heard of it) please follow these instructions. Then, navigate to the cloned repository and execute the following command from with your shell:
+This repository contains a basic JSONForms project template to get you started. It contains an index.html as well as an app.js file containing the application logic. The index.html specifies all relevant dependencies as well as some boilerplate HTML. To retrieve all dependencies we’ll use Bower. If you don’t have Bower yet installed (or never heard of it) please [follow these instructions](http://bower.io/#install-bower). Then, navigate to the cloned repository and execute the following command from with your shell:
 
 `bower install`
 
