@@ -16,8 +16,7 @@ First, you need to download Eclipse and install the Integration Tooling. For thi
 
 ![Menu for installing new software](images/install-new-software.png)
 
-Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18) and make sure to select 'Group items by category'. You should see the EMFForms2JSONForms category. 
-Activate the checkbox (this installs all 4 items in the category). If you do not have EMF Forms and EMF Client Platform in version 1.8.x installed, also select the feature "ECP SDK 3.x" in the category "All SDKs (install one of these). Press _Next_. Accept the EPL and click _Finish_. If prompted with a warning, that unsigned content is installed, press _OK_ (Milestone builds are not signed). When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
+Add this [Update Site URL](http://download.eclipse.org/ecp/releases/releases_target_18) and make sure to select 'Group items by category'. You should see the EMFForms2JSONForms category, which you can activate. If you do not have EMF Forms and EMF Client Platform in version 1.8.x installed, also select the feature "ECP SDK 3.x" in the category "All SDKs (install one of these). Press _Next_. Accept the EPL and click _Finish_. If prompted with a warning, that unsigned content is installed, press _OK_ (Milestone builds are not signed). When the installation is finished, Eclipse will ask to restart. Please confirm to do so.
 
 ### Cloning the JSONForms seed project
 
@@ -69,9 +68,8 @@ You are encouraged to play around with the View model and re-export it as often 
 
 ## Current limitations
 The current implementation of the JSONForms has some limitations which will be fixed soon. Currently these limitations are:
-* all controls have to point to a feature of the Root EClass
 * per type only a single reference is considered during the export, i.e. when there are multiple references with the same type only one will be considered during the export
 * certain layouts and widgets like Categorizations or custom controls are not yet supported
-* No support for rules yet
+* no support for rules yet
 
 If you find anything that is missing or broken please do not hesitate to [open an issue](https://github.com/eclipsesource/jsonforms/issues/new).
