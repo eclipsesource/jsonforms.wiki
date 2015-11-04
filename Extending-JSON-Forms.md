@@ -43,13 +43,13 @@ For controls (type `Control`), you need to set some more properties:
 * `schemaPath`: the schema path to the property which should be rendered. This will hence point to a specific property of the `instance`.
 * `schema`: the overall schema
 
-Because it seems likely to forget one of these properties when creating a control, JSON Forms also provides helper classes. One such class is the `RenderDescriptionFactory`. Below is an example that is taken from the implementation of the `IntegerControl`. Note also, that the `render` method is passed the complete schema and not the sub schema as it is the case with `isApplicable`. Also, it features a parameter of type `IDataProvider`. We'll won't go into detail about data provider in this article, so it's enough to know for now that it provides the current instance via its `data` property.
+Because it seems likely to forget one of these properties when creating a control, JSON Forms also provides helper classes which do most of the initialization themselfes. Below is an example that is taken from the implementation of the `IntegerControl`. Note also, that the `render` method is passed the complete schema and not the sub schema as it is the case with `isApplicable`. Also, it features a parameter of type `IDataProvider`. We'll won't go into detail about data provider in this article, so it's enough to know for now that it provides the current instance via its `data` property.
 
 ```Typescript
 render(element:jsonforms.services.UISchemaElement, schema: SchemaElement, 
        schemaPath: string, dataProvider: jsonforms.services.IDataProvider) {
 
-       var control =  new JSONForms.ControlRenderDescriptio(dataProvider.data, schemaPath);
+       var control =  new JSONForms.ControlRenderDescription(dataProvider.data, schemaPath);
        control['template'] = 
        `<control>
           <input type="number" step="1" id="${schemaPath}"
@@ -61,7 +61,7 @@ render(element:jsonforms.services.UISchemaElement, schema: SchemaElement,
 }
 ```
 
-As you can see you only need to set the `template` property and you are good to go. The rest will be handled by the `RenderDescriptionFactory`. 
+As you can see you only need to set the `template` property and you are good to go. The rest will be handled by the instantiated `ControlRenderDescription`. 
 
 While reading through the template you might have noticed the `data-jsonforms-validation` and `data-jsonforms-model` attributes which you’ll need to add if you want validation support and databinding to work ouf-of-the-box. Basically these are just shortcuts to set up databinding and the validation change listener that is triggered whenever the model is changed.
 
@@ -71,7 +71,7 @@ The `RenderService` is a registry for all available renderers within JSON Forms.
 
 ## Creating a custom renderer
 
-Armed with this knowledge let’s now move on and implement our own custom control render. Clone the seed project in order to have a ready-to-use AngularJS application that uses JSON Forms and install all relevant dependencies:
+Armed with this knowledge let’s now move on and implement our own custom control render in Javascript. Clone the seed project in order to have a ready-to-use AngularJS application that uses JSON Forms and install all relevant dependencies:
 
 ```
 git clone https://github.com/eclipsesource/jsonforms-seed.git custom-control-tutorial
@@ -87,20 +87,20 @@ The UI schema only consists of a `HorizontalLayout` with three Controls and is t
 Let’s now create a custom control for the `name` property of a user. First we’ll need to execute `run` in order to register our control at the `RenderService` while the application is bootstrapping:
 
 ```JavaScript
-app.run(['RenderService', 'RenderDescriptionFactory', function(RenderService, RenderDescriptionFactory) {
+app.run(['RenderService', function(RenderService) {
   // TODO
 }]);
 ```
 
-We inject the `RenderService` and the `RenderDescriptionFactory` which we'll both need as mentioned previously.  Next we define the outline of the control and register it at the RenderService:
+We inject the `RenderService` which we'll need to register our control. Next we define the outline of the control and register it at the RenderService:
 
 ```JavaScript
-app.run(['RenderService', 'RenderDescriptionFactory', function(RenderService, RenderDescriptionFactory) {
+app.run(['RenderService', function(RenderService) {
 
     function MyControl() {
       return {
         priority: 100,
-        render: function(element, subSchema, schemaPath, dataProvider) { ... },
+        render: function(element, schema, schemaPath, dataProvider) { ... },
         isAppplicable: function(element, subSchema, schemaPath) { ... }
       }
     }
@@ -114,17 +114,17 @@ Since multiple controls will be applicable (the `StringControl` will also come i
 Let’s implement the last missing bits:
 
 ```Javascript
+isApplicable: function (element, subSchema, schemaPath) {
+  // check whether the schema path contains name
+  return element.type == "Control" && schemaPath != undefined && schemaPath.indexOf("name") > -1;
+}
+
 render: function(element, schema, schemaPath, dataProvider) {
-  var control = RenderDescriptionFactory.createControlDescription(dataProvider.data, schema, schemaPath);
+  var control = new JSONForms.ControlRenderDescriptio(dataProvider.data, schemaPath);
   control['template'] = 
     '<control><input type="text" style="background-color: #3278b3; color: #8dd0ff"' +    
            'class="form-control" data-jsonforms-model data-jsonforms-validation /></control>';
   return control;
-}
-
-isApplicable: function (element, subSchema, schemaPath) {
-  // check whether the schema path contains name
-  return element.type == "Control" && schemaPath != undefined && schemaPath.indexOf("name") > -1;
 }
 ```
 
