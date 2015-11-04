@@ -49,7 +49,7 @@ Because it seems likely to forget one of these properties when creating a contro
 render(element:jsonforms.services.UISchemaElement, schema: SchemaElement, 
        schemaPath: string, dataProvider: jsonforms.services.IDataProvider) {
 
-       var control =  RenderDescriptionFactory.createControlDescription(dataProvider.data, subSchema, schemaPath);
+       var control =  new JSONForms.ControlRenderDescriptio(dataProvider.data, schemaPath);
        control['template'] = 
        `<control>
           <input type="number" step="1" id="${schemaPath}"
@@ -101,7 +101,7 @@ app.run(['RenderService', 'RenderDescriptionFactory', function(RenderService, Re
       return {
         priority: 100,
         render: function(element, subSchema, schemaPath, dataProvider) { ... },
-        isAppplicable(element, subSchema, schemaPath) { ... }
+        isAppplicable: function(element, subSchema, schemaPath) { ... }
       }
     }
 
@@ -114,18 +114,17 @@ Since multiple controls will be applicable (the `StringControl` will also come i
 Let’s implement the last missing bits:
 
 ```Javascript
-
-isApplicable: function (element, subSchema, schemaPath) {
-  // check whether the schema path contains name
-  return element.type == "Control" && schemaPath != undefined && schemaPath.indexOf("name") > -1;
-}
-
 render: function(element, schema, schemaPath, dataProvider) {
   var control = RenderDescriptionFactory.createControlDescription(dataProvider.data, schema, schemaPath);
   control['template'] = 
     '<control><input type="text" style="background-color: #3278b3; color: #8dd0ff"' +    
            'class="form-control" data-jsonforms-model data-jsonforms-validation /></control>';
   return control;
+}
+
+isApplicable: function (element, subSchema, schemaPath) {
+  // check whether the schema path contains name
+  return element.type == "Control" && schemaPath != undefined && schemaPath.indexOf("name") > -1;
 }
 ```
 
