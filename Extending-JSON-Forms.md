@@ -101,7 +101,7 @@ app.run(['RenderService', function(RenderService) {
       return {
         priority: 100,
         render: function(element, schema, schemaPath, dataProvider) { ... },
-        isAppplicable: function(element, subSchema, schemaPath) { ... }
+        isApplicable: function(element, subSchema, schemaPath) { ... }
       }
     }
 
@@ -120,7 +120,7 @@ isApplicable: function (element, subSchema, schemaPath) {
 }
 
 render: function(element, schema, schemaPath, dataProvider) {
-  var control = new JSONForms.ControlRenderDescriptio(dataProvider.data, schemaPath);
+  var control = new JSONForms.ControlRenderDescription(dataProvider.data, schemaPath);
   control['template'] = 
     '<control><input type="text" style="background-color: #3278b3; color: #8dd0ff"' +    
            'class="form-control" data-jsonforms-model data-jsonforms-validation /></control>';
