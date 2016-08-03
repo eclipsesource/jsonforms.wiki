@@ -9,7 +9,7 @@ Checkout the branch that contains the web pages:
 Install the dependencies of the web page project:
 * `bundle install`
 
-Note that you need to change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the index.html and in the common/main_menu.html before running the web page locally.
+Note that you need to change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `index.html` and in the `common/main_menu.html` before running the web page locally.
 
 Locally run the web page project:
 * `bundle exec jekyll serve`
