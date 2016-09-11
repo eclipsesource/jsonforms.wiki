@@ -11,6 +11,7 @@
 3. Install the dependencies of the web page project:
 
   * `bundle install`
+  * `npm install`
 
 4. Change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `index.html` and in the `common/main_menu.html`.
 
