@@ -1,15 +1,24 @@
-Install the prerequisites (on Ubuntu):
-* `sudo apt-get install ruby ruby-dev make gcc nodejs`
-* `sudo gem install jekyll --no-rdoc --no-ri`
-* `sudo gem install bundler --no-rdoc --no-ri`
+1. Install the prerequisites (on Ubuntu):
 
-Checkout the branch that contains the web pages:
-* `git checkout gh-pages`
+  * `sudo apt-get install ruby ruby-dev make gcc nodejs zlib1g-dev`
+  * `sudo gem install jekyll --no-rdoc --no-ri`
+  * `sudo gem install bundler --no-rdoc --no-ri`
 
-Install the dependencies of the web page project:
-* `bundle install`
+2. Checkout the branch that contains the web pages:
 
-Note that you need to change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `index.html` and in the `common/main_menu.html` before running the web page locally.
+  * `git checkout website`
 
-Locally run the web page project:
-* `bundle exec jekyll serve`
+3. Install the dependencies of the web page project:
+
+  * `bundle install`
+
+4. Change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `index.html` and in the `common/main_menu.html`.
+
+5. Generate the HTML from the Markdown files that is referenced in the `app.js` file.
+
+  * `bundle exec jekyll build --source partials/docs --destination _site/partials/docs/`
+
+6. Finally, start the webpage by entering:
+
+  * `npm run start`
+
