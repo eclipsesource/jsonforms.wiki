@@ -13,7 +13,7 @@
   * `bundle install`
   * `npm install`
 
-4. Change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `index.html` and in the `common/main_menu.html`.
+4. Change the base href from `<base href="/jsonforms/">` to `<base href="/">` in the `src/index.html` and in the `partials/common/main_menu.html`.
 
 5. Generate the HTML from the Markdown files that is referenced in the `app.js` file.
 
