@@ -17,7 +17,7 @@
 
 5. Generate the HTML from the Markdown files that is referenced in the `app.js` file.
 
-  * `bundle exec jekyll build --source partials/docs --destination _site/partials/docs/`
+  * `npm run gen-md`
 
 6. Finally, start the webpage by entering:
 
