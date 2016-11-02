@@ -23,6 +23,11 @@
 
   * `npm run start`
 
-In order to release the website, that is, pushing the build result of the `dist` folder to the `gh-pages` branch, execute the following command:
+In order to release the website, that is, pushing the build result of the `dist` folder to the `gh-pages` branch, follow these steps (this process is not yet ideal as the `dist` folder is also versioned and will be improved in the future):
 
-```git push origin `git subtree split --prefix dist website`:gh-pages```
+* Run `npm run build` if haven't already done so
+* Stage your changes. Also add the `dist` folder to the commit
+* Now push your changes/open a PR on the `website` branch
+* Release your changes to the `gh-pages` branch: ```git push origin `git subtree split --prefix dist website`:gh-pages --force```
+
+
