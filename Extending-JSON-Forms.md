@@ -1,5 +1,7 @@
 # Render architecture
 
+## TODO Most of this still is relevant, nevertheless this needs an update
+
 **_Disclaimer_:** This is only a draft version of the article, it's likely things change. Nevertheless it should give readers a good starting point.
 
 This article introduces the basic architecture of the rendering components within JSON Forms. We'll first take a look at how a single renderer works. Then, we'll describe the `RenderService`, which acts as a registry for renderers and as the entry point for any JSON Forms based application.
