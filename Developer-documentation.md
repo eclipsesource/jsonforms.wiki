@@ -21,3 +21,4 @@
 4. Update [jsonforms2-website](https://github.com/eclipsesource/jsonforms2-website)
 5. Create change log by going through all issue in the milestone 
 6. Publish release on github
+7. Close milestone
