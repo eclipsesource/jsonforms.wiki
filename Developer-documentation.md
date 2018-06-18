@@ -19,6 +19,7 @@
 2. Check https://github.com/eclipsesource/jsonforms/releases for the new release 
 3. Update [jsonforms-react-seed](https://github.com/eclipsesource/jsonforms-react-seed)
 4. Update [jsonforms2-website](https://github.com/eclipsesource/jsonforms2-website)
+   * Generate and copy API docs
 5. Create change log by going through all issue in the milestone 
 6. Publish release on github
 7. Close milestone
