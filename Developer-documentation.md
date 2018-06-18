@@ -23,3 +23,4 @@
 5. Create change log by going through all issue in the milestone 
 6. Publish release on github
 7. Close milestone
+8. Do the twitter :baby_chick:
