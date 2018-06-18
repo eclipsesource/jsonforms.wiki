@@ -10,9 +10,10 @@
 ## Creating a new release
 
 ### Release
-1. `npm login` with 'eclipsesource'
-2. `npm run preparePublish`
-3. `lerna publish`
+1. Run `npm audit`. If any fixes are available, apply them first via a PR
+2. `npm login` with 'eclipsesource'
+3. `npm run preparePublish`
+4. `lerna publish`
 
 ### Post-Release
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
