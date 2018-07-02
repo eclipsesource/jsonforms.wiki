@@ -19,7 +19,7 @@
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
 2. Check https://github.com/eclipsesource/jsonforms/releases for the new release 
 3. Update [jsonforms-react-seed](https://github.com/eclipsesource/jsonforms-react-seed)
-4. Update [make-it-happen-react](https://github.com/edgarmueller/make-it-happen-react)
+4. Update [make-it-happen-react](https://github.com/eclipsesource/make-it-happen-react) and [make-it-happen-angular](https://github.com/eclipsesource/make-it-happen-angular), if necessary
 5. Update [jsonforms2-website](https://github.com/eclipsesource/jsonforms2-website)
    * Generate and copy API docs
 6. Create change log by going through all issues in the milestone 
