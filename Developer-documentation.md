@@ -13,7 +13,10 @@
 1. Run `npm audit`. If any fixes are available, apply them first via a PR
 2. `npm login` with 'eclipsesource'
 3. `npm run preparePublish`
-4. `lerna publish`
+4. Test publishing by either:
+   * Publishing to a private npm registry (TODO)
+   * by using a custom version number, e.g. using a `-rc` suffix
+5. Publish via `lerna publish`
 
 ### Post-Release
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
