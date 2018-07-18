@@ -16,7 +16,7 @@
 2. `npm login` with 'eclipsesource'
 3. `npm run preparePublish`
 4. Test publishing by either:
-   * Publishing to a private npm registry (TODO)
+   * Publishing to a private npm registry (see section 'Test local release')
    * by using a custom version number, e.g. using a `-rc` suffix
 5. Publish via `lerna publish`
 
@@ -31,3 +31,18 @@
 7. Publish release on github
 8. Close milestone
 9. Do the twitter :baby_chick:
+
+### Test local release
+You can test the entire release process locally on your machine. This is useful for when packages are published initially. To do so, follow these instructions:
+
+1. First install [verdaccio](https://github.com/verdaccio/verdaccio) which is a local npm registry that can be started on your machine and follow the instructions to set-up your registry as well as a user. 
+2. Clone a copy of the JSONForms repo, which we'll refer to as `$JSONFORMS_CLONE` from here on 
+3. Navigate to `$JSONFORMS_CLONE` and execute `git config receive.denyCurrentBranch ignore`. This is necessary for pushing the tag created by lerna
+4. Within the repo from which you want to release, execute `git remote add $REMOTE_NAME $JSONFORMS_CLONE`, where `$REMOTE_NAME` is an arbitrary name (except `origin` maybe ;)
+5. Follow the release process by executing `npm run preparePublish`
+6. Execute `lerna publish --git-remote $REMOTE_NAME` (TODO: I also needed to add `--force-publish=*`, otherwise not all packages were picked up, why?)
+7. Check the published packages at `http://localhost:4873` and the created tag within `$JSONFORMS_CLONE`
+8. Consume and test the published packages if they work as intended
+9. If so, revert the repo from where you published to `HEAD^` 
+10. Delete `$JSONFORMS_CLONE`
+11. Revert your `npm registry` settings
