@@ -16,7 +16,7 @@
 2. `npm login` with 'eclipsesource'
 3. `npm run preparePublish`
 4. Test publishing by either:
-   * Publishing to a private npm registry (see section 'Test local release')
+   * Publishing to a private npm registry (see section 'Testing a local release')
    * by using a custom version number, e.g. using a `-rc` suffix
 5. Publish via `lerna publish`
 
@@ -32,7 +32,7 @@
 8. Close milestone
 9. Do the twitter :baby_chick:
 
-### Test local release
+### Testing a local release
 You can test the entire release process locally on your machine. This is useful for when packages are published initially. To do so, follow these instructions:
 
 1. First install [verdaccio](https://github.com/verdaccio/verdaccio) which is a local npm registry that can be started on your machine and follow the instructions to set-up your registry as well as a user. 
