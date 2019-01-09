@@ -46,3 +46,13 @@ You can test the entire release process locally on your machine. This is useful 
 9. If so, revert the repo from where you published to `HEAD^` 
 10. Delete `$JSONFORMS_CLONE`
 11. Revert your `npm registry` settings
+
+## Npm Tags
+Npm tags are string identifiers which can be attached to versions of (released) packages. They can be changed at any time using the [npm dist-tag](https://docs.npmjs.com/cli/dist-tag) command, e.g. `npm dist-tag add <pkg>@<version> <tag>` and `npm dist-tag rm <pkg> <tag>`. Each tag can only be attached to a single version at any point of time. There is no set limit to the amount of tags used.
+
+Users can refer to package versions via their tag, for example `npm install @jsonforms/core@next` installs the version of `@jsonforms/core` which is currently tagged with `next` if it exists.
+
+The only magic tag is `latest`. If a user installs a package without a version specification, e.g. `npm install @jsonforms/core`, npm will deliver the package which is tagged with `latest`. This tag is automatically attached to a newly published version by default. The automatically attached tag can be changed by specifying the [`--dist-tag <tag>`] parameter(https://github.com/lerna/lerna/tree/master/commands/publish#--dist-tag-tag) when publishing via lerna or using the [`--tag <tag>`] parameter(https://docs.npmjs.com/adding-dist-tags-to-packages#publishing-a-package-with-a-dist-tag) when publishing via npm.
+
+Many packages use the `next` tag as a convention to tag (possibly API breaking) releases within their development stream. Other potentially useful tags could be `alpha`, `beta`, `prerelease`, `dev`, `stable` etc.
+
