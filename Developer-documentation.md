@@ -17,7 +17,7 @@
 3. Test publishing by either:
    * Publishing to a private npm registry (see section 'Testing a local release')
    * by using a custom version number, e.g. using a `-rc` suffix
-4. Publish via `npx lerna publish [--dist-tag next] [--git-remote abc]`
+4. Publish via `npx lerna publish [--dist-tag next] [--git-remote abc] [--force-publish]`
 
 ### Post-Release
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
