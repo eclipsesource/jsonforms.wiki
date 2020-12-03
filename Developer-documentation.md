@@ -19,6 +19,7 @@
    * `npx lerna version --no-push --force-publish --git-remote [abc]`
    * Check versions of peer dependencies and manually update commit and tag if necessary
    * `npx lerna publish from-git --git-remote [abc] [--dist-tag next]`
+   * `git push [abc] [tag]`
 
 ### Post-Release Full
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
