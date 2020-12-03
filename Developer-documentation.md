@@ -14,12 +14,13 @@
 ### Release
 1. Run `npm audit`. If any fixes are available, apply them first via a PR
 2. `npm run preparePublish`
-3. Test publishing by either:
-   * Publishing to a private npm registry (see section 'Testing a local release')
-   * by using a custom version number, e.g. using a `-rc` suffix
-4. Publish via `npx lerna publish [--dist-tag next] [--git-remote abc] [--force-publish]`
+3. Test in seed apps (for example via `yalc`)
+4. Publish via lerna. The single command is `npx lerna publish --force-publish --git-remote [abc] [--dist-tag next]` but it doesn't update peer dependencies correctly, therefore:
+   * `npx lerna version --no-push --force-publish --git-remote [abc]`
+   * Check versions of peer dependencies and manually update commit and tag if necessary
+   * `npx lerna publish from-git --git-remote [abc] [--dist-tag next]`
 
-### Post-Release
+### Post-Release Full
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
 2. Check https://github.com/eclipsesource/jsonforms/releases for the new release 
 3. Update [jsonforms-react-seed](https://github.com/eclipsesource/jsonforms-react-seed)
@@ -31,20 +32,11 @@
 8. Close milestone
 9. Do the twitter :baby_chick:
 
-### Testing a local release
-You can test the entire release process locally on your machine. This is useful for when packages are published initially. To do so, follow these instructions:
-
-1. First install [verdaccio](https://github.com/verdaccio/verdaccio) which is a local npm registry that can be started on your machine and follow the instructions to set-up your registry as well as a user. 
-2. Clone a copy of the JSONForms repo, which we'll refer to as `$JSONFORMS_CLONE` from here on 
-3. Navigate to `$JSONFORMS_CLONE` and execute `git config receive.denyCurrentBranch ignore`. This is necessary for pushing the tag created by lerna
-4. Within the repo from which you want to release, execute `git remote add $REMOTE_NAME $JSONFORMS_CLONE`, where `$REMOTE_NAME` is an arbitrary name (except `origin` maybe ;)
-5. Follow the release process by executing `npm run preparePublish`
-6. Execute `lerna publish --git-remote $REMOTE_NAME` (TODO: I also needed to add `--force-publish=*`, otherwise not all packages were picked up, why?)
-7. Check the published packages at `http://localhost:4873` and the created tag within `$JSONFORMS_CLONE`
-8. Consume and test the published packages if they work as intended
-9. If so, revert the repo from where you published to `HEAD^` 
-10. Delete `$JSONFORMS_CLONE`
-11. Revert your `npm registry` settings
+### Post-Release Prerelease
+1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
+2. Check https://github.com/eclipsesource/jsonforms/releases for the new release
+3. Rebuild [jsonforms2-website](https://github.com/eclipsesource/jsonforms2-website) to update next version tag
+4. Do the twitter when it makes sense
 
 ## Npm Tags
 Npm tags are string identifiers which can be attached to versions of (released) packages. They can be changed at any time using the [npm dist-tag](https://docs.npmjs.com/cli/dist-tag) command, e.g. `npm dist-tag add <pkg>@<version> <tag>` and `npm dist-tag rm <pkg> <tag>`. Each tag can only be attached to a single version at any point of time. There is no set limit to the amount of tags used.
