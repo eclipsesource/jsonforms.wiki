@@ -12,8 +12,8 @@
 ## Creating a new release
 
 ### Release
-1. Run `npm audit`. If any fixes are available, apply them first via a PR
-2. `npm run preparePublish`
+1. Run `pnpm audit`. If any fixes are available, apply them first via a PR
+2. `pnpm run preparePublish`
 3. Test in seed apps (for example via `yalc`)
 4. Publish via lerna. The single command is `pnpm exec lerna publish --force-publish --git-remote [abc] [--dist-tag next]` but it doesn't update peer dependencies correctly, therefore:
    * `pnpm exec lerna version --no-push --force-publish --git-remote [abc]`
