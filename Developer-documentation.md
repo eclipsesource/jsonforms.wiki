@@ -15,10 +15,10 @@
 1. Run `npm audit`. If any fixes are available, apply them first via a PR
 2. `npm run preparePublish`
 3. Test in seed apps (for example via `yalc`)
-4. Publish via lerna. The single command is `npx lerna publish --force-publish --git-remote [abc] [--dist-tag next]` but it doesn't update peer dependencies correctly, therefore:
-   * `npx lerna version --no-push --force-publish --git-remote [abc]`
+4. Publish via lerna. The single command is `pnpm exec lerna publish --force-publish --git-remote [abc] [--dist-tag next]` but it doesn't update peer dependencies correctly, therefore:
+   * `pnpm exec lerna version --no-push --force-publish --git-remote [abc]`
    * Check versions of peer dependencies and manually update commit and tag if necessary (`git tag <name> -f`)
-   * `npx lerna publish from-git --git-remote [abc] [--dist-tag next]`
+   * `pnpm exec lerna publish from-git --git-remote [abc] [--dist-tag next]`
    * `git push [abc] [tag]`
 
 ### Post-Release Full
