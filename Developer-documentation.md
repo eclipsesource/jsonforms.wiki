@@ -1,5 +1,11 @@
 # Developer documentation 
 
+## Release process
+
+- Releases are managed by the ["Publish" Github Action](https://github.com/eclipsesource/jsonforms/actions/workflows/publish.yaml)
+- Github Bot account [jsonforms-publish](https://github.com/jsonforms-publish) is allowed to bypass branch protections to push the version update commits on the `master` branch. For this a time-restricted PAT is used which needs to be renewed regularly.
+- NpmJS Bot account [jsonforms-publish](https://www.npmjs.com/~jsonforms-publish) is allowed to release new JSON Forms packages on NpmJS. For this a time-restricted access token is used which needs to be renewed regularly.
+
 ## Creating a new release
 
 Releases are created and published via the ["Publish" Github Action](https://github.com/eclipsesource/jsonforms/actions/workflows/publish.yaml)
