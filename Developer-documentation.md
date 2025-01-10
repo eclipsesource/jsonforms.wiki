@@ -27,4 +27,4 @@ Releases are created and published via the ["Publish" Github Action](https://git
 1. Check https://www.npmjs.com/search?q=%40jsonforms for the new release
 2. Check https://github.com/eclipsesource/jsonforms/releases for the new release
 3. Rebuild [jsonforms2-website](https://github.com/eclipsesource/jsonforms2-website) to update next version tag
-4. Do the twitter when it makes sense
+4. Update news in [website](https://github.com/eclipsesource/jsonforms2-website) if it makes sense
